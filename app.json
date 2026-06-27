@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "FaceForward",
+    "slug": "faceforward",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "faceforward",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.faceforward.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "FaceForward uses the camera so you can take a daily face photo to track changes in your skin over time.",
+        "NSPhotoLibraryUsageDescription": "FaceForward can use photos from your library as skin check-ins."
+      }
+    },
+    "android": {
+      "package": "com.faceforward.app",
+      "permissions": ["CAMERA"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "FaceForward uses the camera so you can take a daily face photo to track changes in your skin over time."
+        }
+      ]
+    ],
+    "extra": {
+      "analyzeUrl": null
+    }
+  }
+}
