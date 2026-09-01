@@ -1,8 +1,8 @@
 # Skydo TikTok Ad
 
-A 9:16 (1080x1920) motion-graphics TikTok ad for Skydo, built with Remotion.
-22.7 seconds @ 30fps, five scenes: hook → hidden-fee statement → brand switch →
-benefit cards → CTA.
+A 9:16 (1080x1920) motion-graphics TikTok ad for Skydo (parental control app), built with Remotion.
+22.7 seconds @ 30fps, five scenes: late-night scroll hook → screen-time report → daylight brand reveal →
+feature cards → App Store CTA.
 
 ## Render
 
